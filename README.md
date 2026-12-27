@@ -66,7 +66,8 @@ Tapping a text field calls the keyboard of Windows, and the bar and its panels m
 quiet until little is left. A click shows how much of every limit is left, when it starts over, and whether it will last at
 this pace. Those who want more on the bar can have a ring with the symbol of the service for each account, numbers, names, and the session together
 with the week. With many accounts the panel can put those of one service together. The numbers come from what other programs keep on your computer: [T3 Code](https://github.com/pingdotgg/t3code)
-(every account you use in it, also when it works in WSL), the Claude app, Claude Code, Codex, Orca, or [any file or address of your own](#limits-from-anywhere).
+(every account you use in it, also when it works in WSL), the Claude app, Claude Code, Codex, Orca, [OpenCode](#opencode) (the Go plan, and the free models'
+daily limit), or [any file or address of your own](#limits-from-anywhere).
 
 **Agents.** If you let several of them work in T3 Code, the pill can tell you when one is done, has a question or needs your
 permission, and a click opens that thread. Sessions of GitHub Copilot, in its app or in a terminal, and those of OpenCode or OpenChamber can do the same. Off until you switch it on
@@ -231,12 +232,13 @@ else talks to the network only once you switch it on:
 | Calendars | the `.ics` addresses you add |
 | Lyrics | title and artist of each song you play, once, to [LRCLIB](https://lrclib.net) |
 | AI plan limits | the `https://` addresses you add, if any; Claude Code and Codex ask their own makers when you let Smooth start them |
+| OpenCode | nothing: its files and its local server stay on this PC |
 
 Login codes are found by looking at notifications on your computer, stay there, and are never written to the disk unless you
 pin one. The clipboard list, pictures included, is a folder on your computer and nothing else, encrypted for your Windows account; a picture
 you drag out or open is an ordinary file from then on. The list can be switched off, and
-leaves out what password managers mark as private, and text that looks like an access key. AI plan limits come from files T3 Code, the Claude app, Codex and, if you
-switch it on, Orca keep on your computer and from the status line of Claude Code, which you can connect and disconnect in the settings. If you allow it there, Smooth
+leaves out what password managers mark as private, and text that looks like an access key. AI plan limits come from files T3 Code, the Claude app, Codex, OpenCode and, if you
+switch it on, Orca keep on your computer, from the local server of OpenCode, and from the status line of Claude Code, which you can connect and disconnect in the settings. If you allow it there, Smooth
 also starts Claude Code and Codex now and then, hidden, to ask them how much is left. They use their own sign-in; Smooth never signs in anywhere,
 and never reads the keys of another program. The pictures of people in notifications come from the list of notifications Windows keeps, which
 is only read while the home panel, the pill or login codes need it.
@@ -291,6 +293,27 @@ service stand together. What [DeepSeek](https://api-docs.deepseek.com/api/get-us
 it is: a script that asks them every now and then and saves the answer is enough. The key stays with that script; Smooth has no place for one,
 and it does not belong into an address either. What `agy usage --json` of Antigravity prints is understood in the same way. Smooth does not start
 that one, because Google does not want other programs to.
+
+## OpenCode
+
+Smooth reads [OpenCode](https://github.com/anomalyco/opencode) from this PC on its own, with no account of its own. Turn it off
+under *Settings → AI limits → OpenCode*.
+
+- **OpenCode Go.** When OpenCode Go is signed in to the local OpenCode server, Smooth asks that server — on `127.0.0.1` only — for
+  the usage limits it reports: rolling (about five hours), weekly and monthly. These are the real percentages OpenCode gives,
+  with when each one starts over.
+- **Free models.** OpenCode does not tell how much of the free daily allowance is left, so Smooth shows:
+  - while the limit is in force (after OpenCode saw a "Free usage limit reached" answer): **0% left** and a countdown to when it
+    comes back;
+  - otherwise an **estimate**: requests that went through to the free models in the last 24 hours, over the number of requests
+    there were in the 24 hours before the limit was last reached (how big a day was then), or 250 if it was not reached in the
+    last month. It is capped at 99%, because only the service itself can say "used up". The real allowance is not fixed and is
+    shared per network address, so the estimate can be early or late; the reset moment shown while limited is exact.
+
+It reads `%APPDATA%\rune-opencode.stable\opencode.sqlite` for when the free models are used up and where the local server is,
+`%USERPROFILE%\.local\share\opencode\opencode.db` for the times of requests to free models, and
+`%USERPROFILE%\.config\opencode\service.json` for the password of the local server. If OpenCode keeps a database locked, Smooth
+reads a temporary copy and deletes it. Nothing is sent off the PC. [docs/OPENCODE.md](docs/OPENCODE.md) has the details.
 
 ## Known limits
 

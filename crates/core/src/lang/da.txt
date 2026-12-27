@@ -951,3 +951,5 @@ km/h = km/t
 20 s = 20 s
 Auto = Auto
 Every app = Alle apps
+Reads the limit of its free models and Go usage from this PC = Læser grænsen for sine gratis modeller og Go-forbrug fra denne PC
+Not on this PC. It shows the limit of its free models and Go usage = Er ikke på denne PC. Viser grænsen for sine gratis modeller og Go-forbrug

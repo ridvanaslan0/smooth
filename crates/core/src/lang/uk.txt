@@ -952,3 +952,5 @@ km/h = км/год
 20 s = 20 с
 Auto = Авто
 Every app = Усі
+Reads the limit of its free models and Go usage from this PC = Читає ліміт безкоштовних моделей і використання Go з цього ПК
+Not on this PC. It shows the limit of its free models and Go usage = Немає на цьому ПК. Показує ліміт безкоштовних моделей і використання Go

@@ -954,3 +954,5 @@ km/h = km/h
 10 s = 10 s
 20 s = 20 s
 Auto = Automático
+Reads the limit of its free models and Go usage from this PC = Lee el límite de sus modelos gratuitos y el uso de Go en este PC
+Not on this PC. It shows the limit of its free models and Go usage = No está en este PC. Muestra el límite de sus modelos gratuitos y el uso de Go

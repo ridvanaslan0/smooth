@@ -952,3 +952,5 @@ km/h = км/сағ
 20 s = 20 с
 Auto = Авто
 Every app = Әр қолданба
+Reads the limit of its free models and Go usage from this PC = Осы компьютерден тегін модельдерінің шегін және Go қолданысын оқиды
+Not on this PC. It shows the limit of its free models and Go usage = Бұл компьютерде жоқ. Тегін модельдерінің шегін және Go қолданысын көрсетеді

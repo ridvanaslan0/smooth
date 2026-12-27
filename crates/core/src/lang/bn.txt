@@ -950,3 +950,5 @@ km/h = কিমি/ঘ
 20 s = 20 সে
 Auto = অটো
 Every app = প্রতিটি অ্যাপ
+Reads the limit of its free models and Go usage from this PC = এই কম্পিউটার থেকে এর বিনামূল্যের মডেলের সীমা ও Go ব্যবহার পড়ে
+Not on this PC. It shows the limit of its free models and Go usage = এই কম্পিউটারে নেই। এর বিনামূল্যের মডেলের সীমা ও Go ব্যবহার দেখায়

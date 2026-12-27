@@ -951,3 +951,5 @@ km/h = χλμ/ώ
 20 s = 20 δ
 Auto = Αυτόματο
 Every app = Όλες οι εφαρμογές
+Reads the limit of its free models and Go usage from this PC = Διαβάζει το όριο των δωρεάν μοντέλων του και τη χρήση του Go από αυτόν τον υπολογιστή
+Not on this PC. It shows the limit of its free models and Go usage = Δεν είναι σε αυτόν τον υπολογιστή. Δείχνει το όριο των δωρεάν μοντέλων του και τη χρήση του Go

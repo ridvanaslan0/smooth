@@ -948,3 +948,5 @@ km/h = км/ч
 10 s = 10 с
 20 s = 20 с
 Auto = Авто
+Reads the limit of its free models and Go usage from this PC = Читает лимит бесплатных моделей и использование Go с этого ПК
+Not on this PC. It shows the limit of its free models and Go usage = Нет на этом ПК. Показывает лимит бесплатных моделей и использование Go

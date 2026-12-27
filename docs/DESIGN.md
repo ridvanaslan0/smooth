@@ -472,7 +472,7 @@ themselves, such as `node_modules`, are left out.
 
 Plan limits are read, not asked for, unless the user wants it (below). `core/usage.rs` turns each source into the same accounts: the files T3 Code refreshes in
 `~/.t3/caches` (only the limits; the rest of those files is left alone), the sessions Codex writes down, what Claude Code hands to its status
-line, the history the Claude app keeps of its percentages (without when they start over; that is taken from another reading if one knows), the readings Orca keeps in `%APPDATA%\orca` (off at first; of each service only the account it read last), and files or addresses in a format of our own. A folder with such a file is watched, so that a change shows at once. The same account from two sources is one account, with the newer numbers. An
+line, the history the Claude app keeps of its percentages (without when they start over; that is taken from another reading if one knows), the readings Orca keeps in `%APPDATA%\orca` (off at first; of each service only the account it read last), OpenCode (its Go plan from its local server, and its free models from the app's state and a count of requests), and files or addresses in a format of our own. A folder with such a file is watched, so that a change shows at once. The same account from two sources is one account, with the newer numbers. An
 account T3 Code has not refreshed for a day longer than the others is a leftover and is not shown. When its `desktop-settings.json` says that it
 works in WSL, `wsl.exe` reads the same files there, every five minutes at most and only while that distribution runs: looking must not start it. Numbers, bars and rings say what is left, unless the settings ask for what is used.
 
@@ -488,6 +488,8 @@ answer ever says that it cost something, it is not asked again until Smooth star
 thirty while they are only on the bar, and not when a file has newer ones. `platform/ask.rs` starts them without a window and gives them thirty seconds. They
 live in a job that ends them with everything they started. Neither the keys they sign in with nor the addresses they call are any business of Smooth: a service that has no such
 command, or whose terms do not allow another program to start it, is left out.
+
+OpenCode is the one source whose free plan does not report a percentage. `platform/opencode.rs` reads when the desktop app last saw the free limit reached (`%APPDATA%\rune-opencode.stable\opencode.sqlite`, state `opencode.global.dat`): while that moment is ahead the free window is used up, with the reset time; after it, the free window is an estimate. For that it counts the assistant messages of free models (`providerID` `opencode`, no error) in the last 24 hours in the local server's `opencode.db`, and divides by the same count in the 24 hours before the limit was last reached, or by 250 when there is no such reading from the last month. Only timestamps and the model and error fields are looked at. Locked databases are copied with their write-ahead log to a temporary folder and read there. The Go plan comes from `GET /api/experimental/usage/limits` on the loopback address the desktop app writes down, with the password from `~/.config/opencode/service.json`; a Go plan hides the free window except while it is used up.
 
 The agents of T3 Code come from its database, `userdata/statev2.sqlite`. It is opened read-only and only for the length of one query (3 ms on a
 database of 1.2 GB), because T3 Code replaces the file when it tidies up, and only after its write-ahead log has changed. The query asks for

@@ -950,3 +950,5 @@ km/h = km/h
 20 s = 20 dtk
 Auto = Auto
 Every app = Semua aplikasi
+Reads the limit of its free models and Go usage from this PC = Membaca batas model gratisnya dan pemakaian Go dari PC ini
+Not on this PC. It shows the limit of its free models and Go usage = Tidak ada di PC ini. Menampilkan batas model gratisnya dan pemakaian Go

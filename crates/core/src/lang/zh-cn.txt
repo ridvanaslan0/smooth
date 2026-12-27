@@ -950,3 +950,5 @@ km/h = km/h
 10 s = 10 秒
 20 s = 20 秒
 Auto = 自动
+Reads the limit of its free models and Go usage from this PC = 从此电脑读取其免费模型的限额和 Go 用量
+Not on this PC. It shows the limit of its free models and Go usage = 此电脑上没有。显示其免费模型的限额和 Go 用量

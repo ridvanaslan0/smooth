@@ -952,3 +952,5 @@ km/h = km/h
 10 s = 10 giây
 20 s = 20 giây
 Auto = Tự động
+Reads the limit of its free models and Go usage from this PC = Đọc giới hạn của các mô hình miễn phí và mức dùng Go từ PC này
+Not on this PC. It shows the limit of its free models and Go usage = Không có trên PC này. Hiển thị giới hạn của các mô hình miễn phí và mức dùng Go

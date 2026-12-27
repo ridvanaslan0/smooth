@@ -949,3 +949,5 @@ km/h = km/h
 10 s = 10초
 20 s = 20초
 Auto = 자동
+Reads the limit of its free models and Go usage from this PC = 이 PC에서 무료 모델의 한도와 Go 사용량을 읽습니다
+Not on this PC. It shows the limit of its free models and Go usage = 이 PC에 없습니다. 무료 모델의 한도와 Go 사용량을 표시합니다

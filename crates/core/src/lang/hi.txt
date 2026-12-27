@@ -947,3 +947,5 @@ km/h = किमी/घं
 20 s = 20 से
 Auto = स्वतः
 Every app = सभी ऐप्स
+Reads the limit of its free models and Go usage from this PC = इस PC से इसके मुफ़्त मॉडलों की सीमा और Go उपयोग पढ़ता है
+Not on this PC. It shows the limit of its free models and Go usage = इस PC पर नहीं है। इसके मुफ़्त मॉडलों की सीमा और Go उपयोग दिखाता है

@@ -952,3 +952,5 @@ km/h = กม./ชม.
 20 s = 20 วินาที
 Auto = อัตโนมัติ
 Every app = ทุกแอป
+Reads the limit of its free models and Go usage from this PC = อ่านขีดจำกัดของโมเดลฟรีและการใช้ Go จากพีซีเครื่องนี้
+Not on this PC. It shows the limit of its free models and Go usage = ไม่มีในพีซีเครื่องนี้ แสดงขีดจำกัดของโมเดลฟรีและการใช้ Go
